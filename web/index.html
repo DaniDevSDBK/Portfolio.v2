@@ -77,19 +77,15 @@
 
     <section class="featured-product section-wrap section-light" id="inventario" aria-labelledby="inventario-title">
       <div class="container">
-        <div class="featured-product-kicker"><p class="eyebrow">PRODUCTO PROPIO · EN USO REAL</p><span class="product-status"><i aria-hidden="true"></i> CLIENTES Y USUARIOS REALES</span></div>
-        <div class="featured-product-grid">
+        <div class="featured-product-showcase">
           <div class="featured-product-copy">
+            <div class="featured-product-kicker"><p class="eyebrow">PRODUCTO PROPIO · EN USO REAL</p><span class="product-status"><i aria-hidden="true"></i> CLIENTES Y USUARIOS REALES</span></div>
             <h2 id="inventario-title">Inventar.io</h2>
             <p class="featured-product-lede">Una aplicación multiinventario para controlar existencias y coordinar operaciones desde web o móvil.</p>
-            <ul class="product-capabilities">
-              <li><strong>Catálogo y ubicaciones</strong><span>Productos y variantes organizados por almacén y ubicación.</span></li>
-              <li><strong>Movimientos trazables</strong><span>Entradas, salidas y traspasos con histórico.</span></li>
-              <li><strong>Reservas y entregas</strong><span>Reservas multiartículo, preparación, entrega y cancelación.</span></li>
-            </ul>
+            <div class="featured-demo"><a class="button primary" href="mailto:danidevsdbk@gmail.com?subject=Demo%20privada%20de%20Inventar.io">Solicitar demo privada <span aria-hidden="true">↗</span></a><span>Instancia aislada · datos ficticios · sin acceso al inventario de producción</span></div>
           </div>
           <figure class="inventory-map">
-            <div class="inventory-map-heading"><span>FLUJO FUNCIONAL</span><span>VISTA ESQUEMÁTICA</span></div>
+            <div class="inventory-map-heading"><span>OPERACIONES CONECTADAS</span><span>VISTA ESQUEMÁTICA</span></div>
             <svg viewBox="0 0 620 270" role="img" aria-labelledby="inventory-map-title inventory-map-desc">
               <title id="inventory-map-title">Flujo funcional de Inventar.io</title>
               <desc id="inventory-map-desc">Productos y ubicaciones conectados con movimientos, reservas y entregas.</desc>
@@ -97,14 +93,18 @@
               <path d="M145 135H245M375 135H475M310 95V62M310 175V208" stroke="url(#mapGlow)" stroke-width="2" stroke-dasharray="5 6"/>
               <g fill="#202b2b" stroke="#63745a" stroke-width="1.5"><rect x="25" y="82" width="120" height="106" rx="9"/><rect x="245" y="82" width="130" height="106" rx="9"/><rect x="475" y="82" width="120" height="106" rx="9"/><rect x="245" y="12" width="130" height="50" rx="8"/><rect x="245" y="208" width="130" height="50" rx="8"/></g>
               <g fill="none" stroke="#d1fa75" stroke-width="2"><path d="M54 112h26v22H54zM85 112h26v22H85zM54 141h26v22H54zM85 141h26v22H85z"/><path d="M276 110h68v48h-68zM286 100v10M334 100v10M285 124h50M285 139h38"/><circle cx="535" cy="119" r="12"/><path d="M515 158c3-17 37-17 40 0M523 119l8 8 16-19"/><path d="M270 37h20M301 37h48M270 233h20M301 233h48"/></g>
-              <g fill="#e6ece4" font-family="system-ui,sans-serif" font-size="13" font-weight="650" text-anchor="middle"><text x="85" y="177">Ubicaciones</text><text x="310" y="177">Movimientos</text><text x="535" y="177">Reservas</text><text x="310" y="42">Catálogo</text><text x="310" y="238">Entregas</text></g>
+              <g fill="#e6ece4" font-family="system-ui,sans-serif" font-size="16" font-weight="650" text-anchor="middle"><text x="85" y="177">Ubicaciones</text><text x="310" y="177">Movimientos</text><text x="535" y="177">Reservas</text><text x="310" y="42">Catálogo</text><text x="310" y="238">Entregas</text></g>
               <circle cx="194" cy="135" r="3" fill="#d1fa75"/><circle cx="424" cy="135" r="3" fill="#d1fa75"/><circle cx="310" cy="74" r="3" fill="#d1fa75"/><circle cx="310" cy="196" r="3" fill="#d1fa75"/>
             </svg>
-            <figcaption>No muestra datos ni pantallas de clientes: resume los flujos del producto.</figcaption>
+            <figcaption>Esquema funcional; no muestra pantallas ni datos de clientes.</figcaption>
           </figure>
-          <div class="featured-product-contribution"><div><span class="contribution-label">MI CONTRIBUCIÓN</span><p>Diseñé prácticamente toda la arquitectura y la base del backend en C#. La IA me apoyó principalmente en la implementación del frontend; revisé e integré esos cambios.</p></div><div class="featured-product-actions"><a class="button primary" href="mailto:danidevsdbk@gmail.com?subject=Demo%20privada%20de%20Inventar.io">Solicitar demo privada <span aria-hidden="true">↗</span></a><span>Instancia aislada · datos ficticios · sin acceso al inventario de producción</span></div></div>
-          <div class="featured-product-tags" aria-label="Tecnologías"><span>.NET 10</span><span>ASP.NET Core</span><span>C#</span><span>EF Core</span><span>React · implementación asistida por IA</span><span>TypeScript</span><span>PWA</span></div>
         </div>
+        <ul class="product-capabilities" aria-label="Funciones principales">
+          <li><span class="capability-index">01</span><div><strong>Catálogo y ubicaciones</strong><span>Productos y variantes organizados por almacén y ubicación.</span></div></li>
+          <li><span class="capability-index">02</span><div><strong>Movimientos trazables</strong><span>Entradas, salidas y traspasos con histórico.</span></div></li>
+          <li><span class="capability-index">03</span><div><strong>Reservas y entregas</strong><span>Reservas multiartículo, preparación, entrega y cancelación.</span></div></li>
+        </ul>
+        <div class="featured-product-contribution"><div><span class="contribution-label">MI CONTRIBUCIÓN</span><p>Diseñé prácticamente toda la arquitectura y la base del backend en C#. La IA me apoyó principalmente en la implementación del frontend; revisé e integré esos cambios.</p></div><div class="featured-product-tags" aria-label="Tecnologías"><span>.NET 10</span><span>ASP.NET Core</span><span>C#</span><span>EF Core</span><span>React · implementación asistida por IA</span><span>TypeScript</span><span>PWA</span></div></div>
       </div>
     </section>
 
@@ -157,16 +157,16 @@
         </div>
         <div class="ai-feature">
           <div><p class="case-type">HABILIDAD · INGENIERÍA ASISTIDA POR IA</p><h3>Diseño y utilizo agentes de IA para ingeniería de software</h3></div>
-          <p>Uso un sistema propio de agentes especializados para apoyar la planificación, implementación y pruebas. Automatizaciones deterministas y espacios aislados permiten delegar tareas; reviso e integro los cambios antes de incorporarlos.</p>
+          <p>Diseñé un flujo de agentes que acompaña cada tarea desde el plan hasta la revisión. Primero se demuestra el fallo; después se implementa y valida con pruebas técnicas y de interfaz. Si una comprobación falla, el trabajo vuelve a la fase que la causó. Mantengo la revisión e integración final.</p>
           <div class="ai-workflow" role="group" aria-label="Arquitectura general del sistema de agentes: coordinación, agentes especializados, herramientas deterministas y revisión humana">
             <p class="ai-workflow-label">ARQUITECTURA · RESUMEN PÚBLICO</p>
             <ol class="ai-flow">
-              <li><span>01</span><strong>Coordinación</strong><small>Alcance y puntos de control</small></li>
-              <li><span>02</span><strong>Agentes especialistas</strong><small>Plan · desarrollo · QA</small></li>
-              <li><span>03</span><strong>Herramientas deterministas</strong><small>Git · tareas repetibles · espacios aislados</small></li>
-              <li><span>04</span><strong>Revisión humana</strong><small>Validar · probar · integrar</small></li>
+              <li><span>01</span><strong>Plan</strong><small>Alcance y decisión técnica</small></li>
+              <li><span>02</span><strong>Prueba roja</strong><small>Demostrar el fallo antes del cambio</small></li>
+              <li><span>03</span><strong>Implementación y QA</strong><small>Código · pruebas · interfaz</small></li>
+              <li><span>04</span><strong>Revisión</strong><small>Corregir la causa · validar · integrar</small></li>
             </ol>
-            <p class="ai-workflow-note">El código se ocupa de la mecánica repetible; los agentes apoyan el análisis y yo mantengo el criterio y la decisión final.</p>
+            <p class="ai-workflow-note">Las tareas mecánicas se automatizan; las decisiones, la revisión y la integración siguen bajo criterio humano.</p>
           </div>
           <div class="ai-tags"><span>Orquestación</span><span>Trabajo paralelo aislado</span><span>Calidad con supervisión humana</span><span>Automatización y rendimiento</span></div>
         </div>
@@ -196,8 +196,6 @@
             <h3>Statsfy</h3><p>Proyecto experimental en .NET MAUI que trabaja autenticación OAuth 2.0 e integración con una API externa.</p><div class="tags"><span>C#</span><span>.NET MAUI</span><span>OAuth 2.0</span><span>API</span></div>
           </a>
         </div>
-      </div>
-      <div class="container">
       </div>
     </section>
 
@@ -291,8 +289,21 @@
               <div class="tags"><span>Concurrencia</span><span>Condiciones de carrera</span><span>Soft delete</span><span>Persistencia</span><span>SQL Server</span><span>Seguridad</span><span>Code review</span><span>CI</span><span>Pruebas de integración</span></div>
             </div>
           </article>
+          <article class="case-study">
+            <div class="case-number">CASE<br>05</div>
+            <div class="case-main">
+              <p class="case-type">AUTOMATIZACIÓN DE PRUEBAS · APLICACIÓN DE ESCRITORIO</p>
+              <h3>Reducir y hacer repetible la regresión de interfaz</h3>
+              <div class="case-content-grid">
+                <div><h4>Problema</h4><p>Probar flujos de un ERP de escritorio a mano era lento y difícil de repetir con los mismos datos y pasos.</p></div>
+                <div><h4>Decisión</h4><p>Diseñé un arnés modular que conduce la interfaz real, prepara y limpia los datos de cada prueba y comprueba los resultados persistidos. Partí de un motor declarativo previo y lo amplié para desarrollo y QA.</p></div>
+                <div><h4>Medición</h4><p>Tomé una red de regresión de referencia y medí el ciclo completo antes y después de optimizarlo.</p></div>
+                <div><h4>Resultado</h4><p>La ejecución pasó de 19 min 51 s a 7 min 56 s, aproximadamente un 60 % menos. El arnés también detectó dos defectos reales de concurrencia en datos.</p></div>
+              </div>
+              <div class="tags"><span>C#</span><span>WinForms</span><span>Pruebas de interfaz</span><span>Regresión automatizada</span><span>Validación de datos</span></div>
+            </div>
+          </article>
         </div>
-
 
         <div class="case-cta"><p>¿Buscas a alguien para evolucionar un producto complejo?</p><a class="button secondary" href="#contacto">Hablemos <span aria-hidden="true">↓</span></a></div>
       </div>

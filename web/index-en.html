@@ -77,34 +77,34 @@
 
     <section class="featured-product section-wrap section-light" id="inventario" aria-labelledby="inventario-title">
       <div class="container">
-        <div class="featured-product-kicker"><p class="eyebrow">OWN PRODUCT · IN REAL USE</p><span class="product-status"><i aria-hidden="true"></i> REAL CUSTOMERS AND USERS</span></div>
-        <div class="featured-product-grid">
+        <div class="featured-product-showcase">
           <div class="featured-product-copy">
+            <div class="featured-product-kicker"><p class="eyebrow">OWN PRODUCT · IN REAL USE</p><span class="product-status"><i aria-hidden="true"></i> REAL CUSTOMERS AND USERS</span></div>
             <h2 id="inventario-title">Inventar.io</h2>
             <p class="featured-product-lede">A multi-inventory app for tracking stock and coordinating operations across web and mobile.</p>
-            <ul class="product-capabilities">
-              <li><strong>Catalogue and locations</strong><span>Products and variants organised by warehouse and location.</span></li>
-              <li><strong>Traceable stock movements</strong><span>Receipts, issues and transfers with history.</span></li>
-              <li><strong>Reservations and deliveries</strong><span>Multi-item reservations, preparation, delivery and cancellation.</span></li>
-            </ul>
+            <div class="featured-demo"><a class="button primary" href="mailto:danidevsdbk@gmail.com?subject=Private%20Inventar.io%20demo">Request a private demo <span aria-hidden="true">↗</span></a><span>Isolated instance · synthetic data · no production inventory access</span></div>
           </div>
           <figure class="inventory-map">
-            <div class="inventory-map-heading"><span>FUNCTIONAL FLOW</span><span>SCHEMATIC VIEW</span></div>
+            <div class="inventory-map-heading"><span>CONNECTED OPERATIONS</span><span>SCHEMATIC VIEW</span></div>
             <svg viewBox="0 0 620 270" role="img" aria-labelledby="inventory-map-title inventory-map-desc">
-              <title id="inventory-map-title">Inventar.io functional flow</title>
-              <desc id="inventory-map-desc">Products and locations connected to movements, reservations and deliveries.</desc>
+              <title id="inventory-map-title">Flujo funcional de Inventar.io</title>
+              <desc id="inventory-map-desc">Productos y ubicaciones conectados con movimientos, reservas y entregas.</desc>
               <defs><linearGradient id="mapGlow" x1="0" x2="1"><stop offset="0" stop-color="#d1fa75" stop-opacity=".85"/><stop offset="1" stop-color="#a5f3cf" stop-opacity=".25"/></linearGradient></defs>
               <path d="M145 135H245M375 135H475M310 95V62M310 175V208" stroke="url(#mapGlow)" stroke-width="2" stroke-dasharray="5 6"/>
               <g fill="#202b2b" stroke="#63745a" stroke-width="1.5"><rect x="25" y="82" width="120" height="106" rx="9"/><rect x="245" y="82" width="130" height="106" rx="9"/><rect x="475" y="82" width="120" height="106" rx="9"/><rect x="245" y="12" width="130" height="50" rx="8"/><rect x="245" y="208" width="130" height="50" rx="8"/></g>
               <g fill="none" stroke="#d1fa75" stroke-width="2"><path d="M54 112h26v22H54zM85 112h26v22H85zM54 141h26v22H54zM85 141h26v22H85z"/><path d="M276 110h68v48h-68zM286 100v10M334 100v10M285 124h50M285 139h38"/><circle cx="535" cy="119" r="12"/><path d="M515 158c3-17 37-17 40 0M523 119l8 8 16-19"/><path d="M270 37h20M301 37h48M270 233h20M301 233h48"/></g>
-              <g fill="#e6ece4" font-family="system-ui,sans-serif" font-size="13" font-weight="650" text-anchor="middle"><text x="85" y="177">Locations</text><text x="310" y="177">Movements</text><text x="535" y="177">Reservations</text><text x="310" y="42">Catalogue</text><text x="310" y="238">Deliveries</text></g>
+              <g fill="#e6ece4" font-family="system-ui,sans-serif" font-size="16" font-weight="650" text-anchor="middle"><text x="85" y="177">Locations</text><text x="310" y="177">Movements</text><text x="535" y="177">Reservations</text><text x="310" y="42">Catalogue</text><text x="310" y="238">Deliveries</text></g>
               <circle cx="194" cy="135" r="3" fill="#d1fa75"/><circle cx="424" cy="135" r="3" fill="#d1fa75"/><circle cx="310" cy="74" r="3" fill="#d1fa75"/><circle cx="310" cy="196" r="3" fill="#d1fa75"/>
             </svg>
-            <figcaption>No customer data or screens are shown; this summarises the product workflows.</figcaption>
+            <figcaption>Functional diagram; no customer screens or data are shown.</figcaption>
           </figure>
-          <div class="featured-product-contribution"><div><span class="contribution-label">MY CONTRIBUTION</span><p>I designed nearly all of the architecture and C# backend foundation. AI mainly supported frontend implementation; I reviewed and integrated those changes.</p></div><div class="featured-product-actions"><a class="button primary" href="mailto:danidevsdbk@gmail.com?subject=Private%20Inventar.io%20demo">Request a private demo <span aria-hidden="true">↗</span></a><span>Isolated instance · synthetic data · no production inventory access</span></div></div>
-          <div class="featured-product-tags" aria-label="Technologies"><span>.NET 10</span><span>ASP.NET Core</span><span>C#</span><span>EF Core</span><span>React · AI-assisted implementation</span><span>TypeScript</span><span>PWA</span></div>
         </div>
+        <ul class="product-capabilities" aria-label="Key features">
+          <li><span class="capability-index">01</span><div><strong>Catalogue and locations</strong><span>Products and variants organised by warehouse and location.</span></div></li>
+          <li><span class="capability-index">02</span><div><strong>Traceable stock movements</strong><span>Receipts, issues and transfers with history.</span></div></li>
+          <li><span class="capability-index">03</span><div><strong>Reservations and deliveries</strong><span>Multi-item reservations, preparation, delivery and cancellation.</span></div></li>
+        </ul>
+        <div class="featured-product-contribution"><div><span class="contribution-label">MY CONTRIBUTION</span><p>I designed nearly all of the architecture and C# backend foundation. AI mainly supported frontend implementation; I reviewed and integrated those changes.</p></div><div class="featured-product-tags" aria-label="Technologies"><span>.NET 10</span><span>ASP.NET Core</span><span>C#</span><span>EF Core</span><span>React · AI-assisted implementation</span><span>TypeScript</span><span>PWA</span></div></div>
       </div>
     </section>
 
@@ -157,16 +157,16 @@
         </div>
         <div class="ai-feature">
           <div><p class="case-type">SKILL · AI-ASSISTED ENGINEERING</p><h3>I design and use AI agents for software engineering</h3></div>
-          <p>I use a private system of specialist agents to support planning, implementation and testing. Deterministic automation and isolated workspaces help delegate tasks; I review and integrate changes before they are adopted.</p>
+          <p>I designed an agent workflow that takes a task from planning through review. It first demonstrates the failure, then implements and validates the change with technical and UI tests. A failed check routes work back to the phase that caused it. I retain final review and integration.</p>
           <div class="ai-workflow" role="group" aria-label="Public overview of the agent system: coordination, specialist agents, deterministic tools and human review">
             <p class="ai-workflow-label">ARCHITECTURE · PUBLIC OVERVIEW</p>
             <ol class="ai-flow">
-              <li><span>01</span><strong>Orchestration</strong><small>Scope and checkpoints</small></li>
-              <li><span>02</span><strong>Specialist agents</strong><small>Plan · build · QA</small></li>
-              <li><span>03</span><strong>Deterministic tooling</strong><small>Git · repeatable tasks · isolated workspaces</small></li>
-              <li><span>04</span><strong>Human review</strong><small>Validate · test · integrate</small></li>
+              <li><span>01</span><strong>Plan</strong><small>Scope and technical decision</small></li>
+              <li><span>02</span><strong>Failing test</strong><small>Prove the issue before the change</small></li>
+              <li><span>03</span><strong>Implementation and QA</strong><small>Code · tests · UI</small></li>
+              <li><span>04</span><strong>Review</strong><small>Fix cause · validate · integrate</small></li>
             </ol>
-            <p class="ai-workflow-note">Code handles repeatable mechanics; agents support analysis, while I retain technical judgement and final approval.</p>
+            <p class="ai-workflow-note">Repeatable mechanics are automated; technical decisions, review and integration remain human-led.</p>
           </div>
           <div class="ai-tags"><span>Orchestration</span><span>Isolated parallel work</span><span>Human-supervised quality</span><span>Automation and performance</span></div>
         </div>
@@ -196,8 +196,6 @@
             <h3>Statsfy</h3><p>An experimental .NET MAUI project exploring OAuth 2.0 authentication and integration with an external API.</p><div class="tags"><span>C#</span><span>.NET MAUI</span><span>OAuth 2.0</span><span>API</span></div>
           </a>
         </div>
-      </div>
-      <div class="container">
       </div>
     </section>
 
@@ -291,8 +289,21 @@
               <div class="tags"><span>Concurrency</span><span>Race conditions</span><span>Soft deletion</span><span>Persistence</span><span>SQL Server</span><span>Security</span><span>Code review</span><span>CI</span><span>Integration testing</span></div>
             </div>
           </article>
+          <article class="case-study">
+            <div class="case-number">CASE<br>05</div>
+            <div class="case-main">
+              <p class="case-type">TEST AUTOMATION · DESKTOP APPLICATION</p>
+              <h3>Making UI regression faster and repeatable</h3>
+              <div class="case-content-grid">
+                <div><h4>Problem</h4><p>Manually checking desktop ERP workflows was slow and difficult to repeat with consistent data and steps.</p></div>
+                <div><h4>Decision</h4><p>I designed a modular harness that drives the real UI, prepares and cleans each test's data, and checks persisted results. I built on an earlier declarative test engine and extended it for development and QA.</p></div>
+                <div><h4>Measurement</h4><p>I used a reference regression suite and measured its full run before and after optimisation.</p></div>
+                <div><h4>Outcome</h4><p>The run dropped from 19m 51s to 7m 56s, about 60% less. The harness also surfaced two real data-concurrency defects.</p></div>
+              </div>
+              <div class="tags"><span>C#</span><span>WinForms</span><span>UI testing</span><span>Automated regression</span><span>Data validation</span></div>
+            </div>
+          </article>
         </div>
-
 
         <div class="case-cta"><p>Looking for an engineer to evolve a complex product?</p><a class="button secondary" href="#contacto">Let's talk <span aria-hidden="true">↓</span></a></div>
       </div>

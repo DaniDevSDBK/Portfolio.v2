@@ -27,6 +27,7 @@ Software Developer with professional experience since 2023 across production ERP
 - Builds and extends integrations using REST APIs, OAuth 2.0, email services, scheduled files, external databases, XML and XSD validation.
 - Supports users and customers and investigates production incidents through to resolution.
 - Fixed concurrency defects and race conditions; implemented logical deletion while adapting affected queries and workflows.
+- Designed a modular UI regression harness for desktop ERP workflows, extending an existing declarative test engine for development and QA. A reference run fell from 19m 51s to 7m 56s (about 60% less); it also found two real data-concurrency defects.
 - Contributes to code reviews, integration tests, CI, releases, security improvements and engineering automation.
 
 ## Skills
@@ -37,7 +38,7 @@ Software Developer with professional experience since 2023 across production ERP
 - **Cloud and delivery:** Azure, Git, pull request review, integration testing, CI and release coordination.
 - **Reliability:** concurrency and race-condition diagnosis, resilient error handling, SQL-injection remediation and credential protection.
 - **Frontend exposure:** React and TypeScript on Inventar.io; AI assisted much of the frontend implementation. Do not present this as independent React expertise.
-- **Engineering automation:** AI-agent workflows for planning, implementation and test support, with human review before integration.
+- **Engineering automation:** designed an AI-agent workflow that proves a failure before implementation, runs technical and UI checks, routes failures back to their cause, and keeps final review and integration human-led.
 
 ## Selected personal projects
 
@@ -52,4 +53,4 @@ Software Developer with professional experience since 2023 across production ERP
 
 ## Accuracy and privacy
 
-Professional cases are anonymized. No client names, internal identifiers, confidential system names, agent names, prompts or private implementation details are included. No unverified performance, savings, user-volume or time metrics are claimed. Technical descriptions should distinguish professional experience from personal projects and AI-assisted frontend exposure.
+Professional cases are anonymized. No client names, internal identifiers, confidential system names, agent names, prompts or private implementation details are included. The UI regression figures are measured against a reference run; no unverified savings, user-volume or time metrics are claimed. Technical descriptions should distinguish professional experience from personal projects and AI-assisted frontend exposure.
