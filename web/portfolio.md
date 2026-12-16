@@ -38,10 +38,11 @@ Software Developer with professional experience since 2023 across production ERP
 - **Cloud and delivery:** Azure, Git, pull request review, integration testing, CI and release coordination.
 - **Reliability:** concurrency and race-condition diagnosis, resilient error handling, SQL-injection remediation and credential protection.
 - **Frontend exposure:** React and TypeScript on Inventar.io; AI assisted much of the frontend implementation. Do not present this as independent React expertise.
-- **Engineering automation:** designed an AI-agent workflow that proves a failure before implementation, runs technical and UI checks, routes failures back to their cause, and keeps final review and integration human-led.
+- **AI-agent engineering workflow:** designed and maintains an orchestrated workflow for software tasks, with specialist stages for technical planning, implementation, test design, UI validation and code review. The planner produces a plan without editing code; QA derives checks from the change itself. A failing test proves the issue before a fix. Failed checks return to their source stage, while environment failures are isolated. Review and QA can run in parallel against the same code snapshot. Human review controls plan approval and final integration; the workflow was introduced to the team and shared in training.
 
 ## Selected personal projects
 
+- **Orquesta** (private source) — Windows desktop application to coordinate AI coding agents through staged workflows, isolated Git worktrees and human approvals. Tauri, Rust, React, TypeScript, SQLite. Product, architecture and security criteria defined by DaniDev; developed by directing AI agents.
 - [ProjectDI_WPF](https://github.com/DaniDevSDBK/ProjectDI_WPF) — C#/.NET and WPF video-game library and recommendations.
 - [PManager](https://github.com/DaniDevSDBK/PManager) — WPF/MVVM credential manager with password generation and RSA-based storage.
 - [Statsfy](https://github.com/DaniDevSDBK/Statsfy) — .NET MAUI project integrating OAuth 2.0 and an external API.

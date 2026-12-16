@@ -58,6 +58,16 @@ También he preparado una presentación breve para el perfil de GitHub: [README-
 
 ## Proyectos destacados
 
+### Orquesta
+
+<img src="web/assets/orquesta-esfera.webp" alt="Grafo 3D de Orquesta con datos de ejemplo" width="60%">
+
+Aplicación de escritorio para coordinar agentes de programación, con flujos por etapas y aprobación humana. Código privado; captura con datos de ejemplo.
+
+<sub>Tauri · Rust · React · TypeScript</sub>
+
+### Proyectos anteriores
+
 <table>
   <tr>
     <td width="33%" valign="top">
@@ -81,7 +91,7 @@ También he preparado una presentación breve para el perfil de GitHub: [README-
   </tr>
 </table>
 
-<sub>Abre cualquier captura o título para ir directamente al repositorio del proyecto.</sub>
+<sub>Abre la captura o el título de un proyecto anterior para ir a su repositorio.</sub>
 
 ## Producto en uso real: Inventar.io
 
