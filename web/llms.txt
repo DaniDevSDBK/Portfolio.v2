@@ -10,6 +10,7 @@
 - [Portfolio web en español](index.html): perfil, experiencia anonimizada, casos de integración, arquitectura de agentes, stack y contacto.
 - [English portfolio](index-en.html): English version of the portfolio, with matching case studies and contact details.
 - [Inventar.io](index.html#inventario): producto propio de inventario multiusuario en uso real; código de la aplicación privado.
+- [Órbita](index.html#proyectos): app personal de aprendizaje offline-first para Android y web, basada en práctica de recuperación y repetición espaciada FSRS; código privado.
 
 ## Repositorios
 

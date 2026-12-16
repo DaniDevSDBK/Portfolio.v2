@@ -66,32 +66,15 @@ Aplicación de escritorio para coordinar agentes de programación, con flujos po
 
 <sub>Tauri · Rust · React · TypeScript</sub>
 
+### Órbita
+
+App personal de aprendizaje para Android y web, disponible sin conexión y con los datos guardados en el dispositivo. Usa práctica de recuperación y repetición espaciada FSRS. Código privado.
+
+<sub>React · TypeScript · Capacitor · FSRS</sub>
+
 ### Proyectos anteriores
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://github.com/DaniDevSDBK/ProjectDI_WPF"><img src="web/assets/projectdi.png" alt="Captura de ProjectDI_WPF" width="100%"></a>
-      <h3><a href="https://github.com/DaniDevSDBK/ProjectDI_WPF">ProjectDI_WPF ↗</a></h3>
-      <p>Aplicación de escritorio para organizar una biblioteca de videojuegos y explorar recomendaciones según preferencias.</p>
-      <sub><strong>C#</strong> · WPF · .NET</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/DaniDevSDBK/PManager"><img src="web/assets/pmanager.png" alt="Captura de PManager" width="100%"></a>
-      <h3><a href="https://github.com/DaniDevSDBK/PManager">PManager ↗</a></h3>
-      <p>Gestor de credenciales de escritorio con arquitectura MVVM, generador de contraseñas y almacenamiento con RSA.</p>
-      <sub>WPF · MVVM · RSA</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/DaniDevSDBK/Statsfy"><img src="web/assets/statsfy.png" alt="Captura de Statsfy" width="100%"></a>
-      <h3><a href="https://github.com/DaniDevSDBK/Statsfy">Statsfy ↗</a></h3>
-      <p>Proyecto experimental .NET MAUI que explora autenticación OAuth 2.0 e integración con una API externa.</p>
-      <sub>C# · .NET MAUI · OAuth 2.0 · API</sub>
-    </td>
-  </tr>
-</table>
-
-<sub>Abre la captura o el título de un proyecto anterior para ir a su repositorio.</sub>
+<sub>[ProjectDI_WPF](https://github.com/DaniDevSDBK/ProjectDI_WPF) · biblioteca de juegos (C#/WPF); [PManager](https://github.com/DaniDevSDBK/PManager) · gestor de credenciales (WPF/MVVM); [Statsfy](https://github.com/DaniDevSDBK/Statsfy) · integración OAuth/API (.NET MAUI).</sub>
 
 ## Producto en uso real: Inventar.io
 
