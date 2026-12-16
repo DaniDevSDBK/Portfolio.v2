@@ -134,3 +134,4 @@ web/
 ---
 
 <div align="center"><sub>Diseñado y desarrollado por <strong>DaniDev</strong> · © 2026</sub></div>
+---
