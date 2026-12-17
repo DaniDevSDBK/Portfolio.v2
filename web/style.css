@@ -384,6 +384,9 @@ p, h1, h2, h3, h4 { margin-top: 0; }
 .project-feature-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); align-items: end; gap: 1.2rem 3rem; padding-inline: clamp(1.2rem, 3.2vw, 2.6rem); }
 .project-feature-meta { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem; }
 .project-private { padding: .12rem .6rem; border: 1px solid #40524c; border-radius: 999px; color: var(--muted); font-size: .7rem; font-weight: 650; }
+.project-public { border-color: var(--lime); color: var(--lime); text-decoration: none; }
+.project-public:hover { background: var(--lime); color: var(--mint-ink); }
+.section-light .project-public:focus-visible { outline-color: var(--lime); }
 .project-feature h3 { margin: .7rem 0 1rem; font-size: clamp(2.3rem, 4.6vw, 3.6rem); line-height: 1; letter-spacing: -.06em; }
 .project-feature .tags { margin-top: 1.3rem; }
 .project-feature .tags span { border-color: #3c4a46; background: #202b2b; color: #c1cbc7; }

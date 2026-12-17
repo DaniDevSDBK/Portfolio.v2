@@ -14,6 +14,7 @@
 
 ## Repositorios
 
+- [AIHub](https://github.com/DaniDevSDBK/AIHub): CLI en Rust para empaquetar, compartir e instalar recursos de Claude Code y Codex; versión 1.0.0, licencia MIT.
 - [ProjectDI_WPF](https://github.com/DaniDevSDBK/ProjectDI_WPF): escritorio, C# y WPF.
 - [PManager](https://github.com/DaniDevSDBK/PManager): gestor de credenciales, WPF/MVVM y RSA.
 - [Statsfy](https://github.com/DaniDevSDBK/Statsfy): .NET MAUI, OAuth 2.0 y API.

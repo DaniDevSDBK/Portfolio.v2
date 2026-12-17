@@ -66,6 +66,14 @@ Aplicación de escritorio para coordinar agentes de programación, con flujos po
 
 <sub>Tauri · Rust · React · TypeScript</sub>
 
+### AIHub
+
+<img src="web/assets/aihub-instalar.webp" alt="Terminal con AIHub: descubre los recursos de un equipo de ejemplo e instala un agente y una skill" width="60%">
+
+Herramienta de línea de comandos para compartir skills, agentes, plugins y hooks de Claude Code y Codex mediante Git. [Código abierto con licencia MIT](https://github.com/DaniDevSDBK/AIHub); captura con un ejemplo inventado.
+
+<sub>Rust · CLI · Git · GitHub Actions</sub>
+
 ### Órbita
 
 App personal de aprendizaje para Android y web, disponible sin conexión y con los datos guardados en el dispositivo. Usa práctica de recuperación y repetición espaciada FSRS. Código privado.
