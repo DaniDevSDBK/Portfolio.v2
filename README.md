@@ -74,6 +74,14 @@ Herramienta de línea de comandos para compartir skills, agentes, plugins y hook
 
 <sub>Rust · CLI · Git · GitHub Actions</sub>
 
+### Criterio
+
+<img src="web/assets/criterio-resultado.webp" alt="Criterio: notas de un criterio y resultado de la comparación" width="60%">
+
+App para comparar opciones según lo que importa a cada persona: ordena las alternativas, explica el motivo y avisa de qué cambiaría el resultado. Código privado; capturas con datos de ejemplo.
+
+<sub>C# · .NET MAUI · SQLite · xUnit</sub>
+
 ### Órbita
 
 <img src="web/assets/orbita-niveles.webp" alt="Órbita: un concepto con los niveles Recordar, Dominar, Aplicar y Crear" width="60%">
