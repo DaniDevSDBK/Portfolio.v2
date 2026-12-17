@@ -7,28 +7,43 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
   group: pages
   cancel-in-progress: true
 
+# Upload and deploy run in separate jobs, with one delayed retry, because a freshly
+# uploaded artifact is not always listed yet (actions/deploy-pages#451). It also makes
+# "Re-run failed jobs" safe: it deploys again without uploading a duplicate artifact.
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  upload:
     runs-on: ubuntu-24.04
     steps:
       - name: Check out repository
         uses: actions/checkout@v5
-      - name: Configure GitHub Pages
-        uses: actions/configure-pages@v6
       - name: Upload website files
         uses: actions/upload-pages-artifact@v5
         with:
           path: web
+
+  deploy:
+    needs: upload
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url || steps.retry.outputs.page_url }}
+    steps:
       - name: Deploy to GitHub Pages
         id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+      - name: Wait for the artifact to be listed
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 45
+      - name: Retry the deployment
+        id: retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v5
