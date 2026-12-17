@@ -74,11 +74,13 @@ Herramienta de línea de comandos para compartir skills, agentes, plugins y hook
 
 <sub>Rust · CLI · Git · GitHub Actions</sub>
 
-### Órbita
+### Perdura
 
-App personal de aprendizaje para Android y web, disponible sin conexión y con los datos guardados en el dispositivo. Usa práctica de recuperación y repetición espaciada FSRS. Código privado.
+<img src="web/assets/perdura-niveles.webp" alt="Perdura: un concepto con los niveles Recordar, Dominar, Aplicar y Crear" width="60%">
 
-<sub>React · TypeScript · Capacitor · FSRS</sub>
+App de aprendizaje para Android y web, sin cuenta y sin conexión. Usa repetición espaciada FSRS, guarda los datos en SQLite en el dispositivo y sincroniza a través de una carpeta propia, sin servidor. Código privado; captura con datos de ejemplo.
+
+<sub>React · TypeScript · SQLite · Capacitor · FSRS</sub>
 
 ### Proyectos anteriores
 

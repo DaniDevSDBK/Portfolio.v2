@@ -392,9 +392,6 @@ p, h1, h2, h3, h4 { margin-top: 0; }
 .project-feature .tags span { border-color: #3c4a46; background: #202b2b; color: #c1cbc7; }
 .project-feature-copy p { margin: 0 0 .8rem; color: #c3cecb; font-size: .95rem; }
 .project-feature-copy p:last-child { margin-bottom: 0; }
-.project-feature-compact { padding-block: 1.5rem; }
-.project-feature-compact .project-feature-head { align-items: center; }
-.project-feature-compact .project-feature-head h3 { font-size: clamp(2.1rem, 3.5vw, 2.8rem); }
 .project-earlier .project-history-links { margin: .55rem 0 0; line-height: 1.8; }
 .project-history-links a { color: #34573f; font-weight: 750; text-decoration-thickness: 1px; text-underline-offset: .2em; }
 .project-history-links a:hover { color: #1b3423; }
