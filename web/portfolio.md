@@ -44,7 +44,7 @@ Software Developer with professional experience since 2023 across production ERP
 
 - **Orquesta** (private source) — Windows desktop app for coordinating coding agents through staged workflows, isolated Git worktrees and human approvals. Tauri, Rust, React, TypeScript, SQLite. Product and architecture defined by DaniDev; developed by directing AI agents.
 - **[AIHub](https://github.com/DaniDevSDBK/AIHub)** (open source, MIT) — Rust command-line tool to package, share through Git and install skills, agents, plugins and hooks for Claude Code and Codex. Rejects unsafe paths, known credential formats and overwrites. Version 1.0.0 with a Windows installer and CI on Windows and Linux.
-- **Perdura** (private source, formerly Órbita) — Offline-first Android and web learning app built around retrieval practice and FSRS spaced repetition. Local SQLite storage, serverless multi-device sync through a user-owned folder, Markdown topics, Anki import, and practical challenges and projects. React, TypeScript, Capacitor, SQLite.
+- **Órbita** (private source) — Offline-first Android and web learning app built around retrieval practice and FSRS spaced repetition. Local SQLite storage, serverless multi-device sync through a user-owned folder, Markdown topics, Anki import, and practical challenges and projects. React, TypeScript, Capacitor, SQLite.
 - Earlier projects: [ProjectDI_WPF](https://github.com/DaniDevSDBK/ProjectDI_WPF) (C#/WPF game library), [PManager](https://github.com/DaniDevSDBK/PManager) (WPF/MVVM credential manager), and [Statsfy](https://github.com/DaniDevSDBK/Statsfy) (.NET MAUI, OAuth 2.0 and API integration).
 
 ## Contact

@@ -457,3 +457,25 @@ p, h1, h2, h3, h4 { margin-top: 0; }
   .carousel-tabs { flex: 1 0 100%; order: -1; justify-content: center; }
 }
 @media (prefers-reduced-motion: reduce) { .carousel-image, .carousel-slide figcaption { transition: none; } }
+
+/* Fichas compactas de proyectos: carrusel pequeño; en escritorio, a la derecha del texto. */
+.project-feature { --pad: clamp(1.1rem, 2.2vw, 1.6rem); padding-block: var(--pad); }
+.project-feature-head { grid-template-columns: 1fr; gap: .9rem; padding-inline: var(--pad); }
+.project-feature h3 { margin: .5rem 0 .7rem; font-size: clamp(1.9rem, 3.2vw, 2.5rem); }
+.project-feature .tags { margin-top: .7rem; }
+.project-feature-copy p { margin-bottom: .6rem; font-size: .92rem; }
+.project-feature .carousel { --slide: min(80%, 460px); margin-top: 1rem; }
+.project-feature .carousel-track { gap: .8rem; padding-block: .3rem; }
+.project-feature .carousel-image { border-radius: .5rem; box-shadow: 0 10px 26px rgb(8 14 13 / 30%); }
+.project-feature .carousel-zoom { right: .5rem; bottom: .5rem; width: 32px; height: 32px; }
+.project-feature .carousel-slide figcaption { margin-top: .6rem; }
+.project-feature .carousel-slide figcaption strong { font-size: 1rem; }
+.project-feature .carousel-slide figcaption span { margin-top: .1rem; font-size: .82rem; line-height: 1.4; }
+.project-feature .carousel-bar { margin-top: .3rem; }
+.project-feature .carousel-arrow { width: 40px; height: 40px; }
+.project-feature .carousel-tabs button { min-height: 40px; padding-inline: .8rem; font-size: .82rem; }
+.project-feature .carousel-note { margin-top: .4rem; }
+@media (min-width: 960px) {
+  .project-feature { --pad: 1.25rem; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); align-items: center; }
+  .project-feature .carousel { --slide: min(80%, 480px); margin-top: 0; }
+}

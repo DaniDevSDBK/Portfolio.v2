@@ -74,9 +74,9 @@ Herramienta de línea de comandos para compartir skills, agentes, plugins y hook
 
 <sub>Rust · CLI · Git · GitHub Actions</sub>
 
-### Perdura
+### Órbita
 
-<img src="web/assets/perdura-niveles.webp" alt="Perdura: un concepto con los niveles Recordar, Dominar, Aplicar y Crear" width="60%">
+<img src="web/assets/orbita-niveles.webp" alt="Órbita: un concepto con los niveles Recordar, Dominar, Aplicar y Crear" width="60%">
 
 App de aprendizaje para Android y web, sin cuenta y sin conexión. Usa repetición espaciada FSRS, guarda los datos en SQLite en el dispositivo y sincroniza a través de una carpeta propia, sin servidor. Código privado; captura con datos de ejemplo.
 
