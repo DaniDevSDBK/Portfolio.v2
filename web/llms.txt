@@ -11,7 +11,7 @@
 - [English portfolio](index-en.html): English version of the portfolio, with matching case studies and contact details.
 - [Inventar.io](index.html#inventario): producto propio de inventario multiusuario en uso real; código de la aplicación privado.
 - [Criterio](index.html#proyectos): app de toma de decisiones para Android en C# y .NET MAUI; compara opciones con criterios ponderados y explica el resultado; SQLite local y pruebas con xUnit; versión 2.0.0, código privado.
-- [Órbita](index.html#proyectos): app de aprendizaje para Android y web, sin cuenta y sin conexión; SQLite local, repetición espaciada FSRS, sincronización por carpeta sin servidor e importación de Anki; versión 1.1.1, código privado.
+- [Órbita](https://github.com/DaniDevSDBK/orbita): app de aprendizaje para Android y web, sin cuenta y sin conexión; SQLite local, repetición espaciada FSRS, sincronización por carpeta sin servidor e importación de Anki; versión 1.1.3, código publicado sin licencia abierta y descarga para Android.
 
 ## Repositorios
 

@@ -86,7 +86,7 @@ App para comparar opciones según lo que importa a cada persona: ordena las alte
 
 <img src="web/assets/orbita-niveles.webp" alt="Órbita: un concepto con los niveles Recordar, Dominar, Aplicar y Crear" width="60%">
 
-App de aprendizaje para Android y web, sin cuenta y sin conexión. Usa repetición espaciada FSRS, guarda los datos en SQLite en el dispositivo y sincroniza a través de una carpeta propia, sin servidor. Código privado; captura con datos de ejemplo.
+App de aprendizaje para Android y web, sin cuenta y sin conexión. Usa repetición espaciada FSRS, guarda los datos en SQLite en el dispositivo y sincroniza a través de una carpeta propia, sin servidor. [Código y descarga para Android](https://github.com/DaniDevSDBK/orbita); captura con datos de ejemplo.
 
 <sub>React · TypeScript · SQLite · Capacitor · FSRS</sub>
 
